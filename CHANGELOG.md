@@ -4,6 +4,14 @@
 
 ## Unreleased
 
+## 2.0.0
+
+`2026-12-11`
+
+- breaking: Node 要求调整为 `>=22.18`（CI / Release 同步）
+- chore: `@hey-api/openapi-ts` 升到 `0.99.0`，TypeScript 升到 `6.0.x`，构建改为 `tsup@9`
+- chore: 移除已内置进生成器的 `@hey-api/client-axios`；插件名 `@hey-api/client-axios` 仍用于生成 Axios SDK
+
 ## 1.0.0
 
 `2026-10-29`

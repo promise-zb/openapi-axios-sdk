@@ -62,7 +62,7 @@ npm i -D openapi-axios-sdk
 pnpm add axios
 ```
 
-想用 TypeScript 的类型提示，项目里需要有 TypeScript（建议 5.x 以上，和本包 `peerDependencies` 里写的一致即可）。
+跑 `openapi-gen` 需要 **Node.js 22.18 及以上**。想用 TypeScript 的类型提示，项目里需要有 TypeScript（5.x 或 6.x，和本包 `peerDependencies` 里写的 `>=5.0.0` 一致即可）。
 
 ---
 

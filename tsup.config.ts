@@ -7,7 +7,7 @@ export default defineConfig({
     config: 'src/config.ts',
   },
   format: ['esm'],
-  target: 'node18',
+  target: 'node22',
   dts: true,
   clean: true,
   sourcemap: false,
@@ -15,5 +15,5 @@ export default defineConfig({
   treeshake: true,
   minify: false,
   shims: false,
-  external: ['axios', 'jiti', '@apidevtools/swagger-parser', '@hey-api/client-axios', '@hey-api/openapi-ts'],
+  external: ['axios', 'jiti', '@apidevtools/swagger-parser', '@hey-api/openapi-ts'],
 });

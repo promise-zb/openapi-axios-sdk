@@ -1,6 +1,6 @@
 {
   "name": "openapi-axios-sdk",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "Generate fully-typed Axios SDKs from OpenAPI / Swagger specs. Multi-spec runtime isolation (BASE / token / headers don't pollute each other), incremental cache, defineConfig + CLI. Built on top of @hey-api/openapi-ts.",
   "keywords": [
     "axios",
@@ -71,8 +71,7 @@
   },
   "dependencies": {
     "@apidevtools/swagger-parser": "^12.1.0",
-    "@hey-api/client-axios": "0.9.1",
-    "@hey-api/openapi-ts": "0.94.5",
+    "@hey-api/openapi-ts": "0.99.0",
     "axios": "^1.7.9",
     "jiti": "^2.4.2"
   },
@@ -80,15 +79,20 @@
     "@types/node": "^22.10.0",
     "oxfmt": "^0.48.0",
     "oxlint": "^1.63.0",
-    "tsup": "^8.3.5",
-    "typescript": "~5.9.3",
+    "tsup": "^9.0.0",
+    "typescript": "~6.0.3",
     "vitest": "^4.1.5"
   },
   "peerDependencies": {
     "typescript": ">=5.0.0"
   },
   "engines": {
-    "node": ">=20.19"
+    "node": ">=22.18"
   },
-  "packageManager": "pnpm@10.33.4"
+  "packageManager": "pnpm@10.33.4",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
 }

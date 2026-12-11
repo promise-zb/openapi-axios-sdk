@@ -43,7 +43,7 @@ cd openapi-axios-sdk
 pnpm install
 ```
 
-> 仓库通过 `package.json#packageManager` 锁定 `pnpm@10.33.4`（兼容 Node `>=20.19`）。
+> 仓库通过 `package.json#packageManager` 锁定 `pnpm@10.33.4`（需要 Node `>=22.18`，与 `@hey-api/openapi-ts` 一致）。
 
 2. 登录 npm：`npm login`，确认 `npm whoami`。
 3. 检查包名是否可用：`npm view openapi-axios-sdk`。
@@ -133,8 +133,8 @@ pnpm dlx openapi-gen --help
 
 再细一点：
 
-- **CI** 用 Node `20` 和 `22` 各跑一遍，脚本在 `.github/workflows/reusable-check.yml`。
-- **Release** 里先调同一套检查（默认 Node `20`），成功后再 `pnpm publish`。推 `v*` 标签**不会**自动再跑一遍 CI（因为 CI 只盯着 `main` 和 PR）。若你希望「只有合并进 main 且全绿过的代码才打 tag」，要在 GitHub 里给 `main` 开**分支保护**，让合并前必须通过 CI。
+- **CI** 用 Node `22` 跑检查，脚本在 `.github/workflows/reusable-check.yml`。
+- **Release** 里先调同一套检查（Node `22`），成功后再 `pnpm publish`。推 `v*` 标签**不会**自动再跑一遍 CI（因为 CI 只盯着 `main` 和 PR）。若你希望「只有合并进 main 且全绿过的代码才打 tag」，要在 GitHub 里给 `main` 开**分支保护**，让合并前必须通过 CI。
 
 发布工作流需要仓库 Secret：`NPM_TOKEN`。
 
